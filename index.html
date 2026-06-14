@@ -1,40 +1,120 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Agro Forte, Futuro Sustentável</title>
 
-  <link rel="stylesheet" href="style.css">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Agro Forte, Futuro Sustentável</title>
+
+<link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-  <header class="hero">
+<div class="acessibilidade">
 
-    <div class="overlay">
+<button onclick="aumentarFonte()">A+</button>
 
-      <h1>AGRO FORTE</h1>
+<button onclick="diminuirFonte()">A-</button>
 
-      <h2>🌱 FUTURO SUSTENTÁVEL 🌎</h2>
+<button onclick="modoEscuro()">🌙</button>
 
-      <p>
-        Produzir alimentos e preservar a natureza para as futuras gerações.
-      </p>
+</div>
 
-      <a href="#cards" class="botao">
-        Explorar
-      </a>
+<header class="hero">
 
-    </div>
+<div class="overlay">
 
-  </header>
+<h1>AGRO FORTE</h1>
 
-  <section id="cards">
-    <h2>Nosso Compromisso</h2>
-  </section>
+<h2>FUTURO SUSTENTÁVEL</h2>
 
-  <script src="script.js"></script>
+<p>
+Produzindo hoje com responsabilidade para garantir um amanhã melhor.
+</p>
+
+<a href="#dashboard" class="botao">
+Explorar
+</a>
+
+</div>
+
+</header>
+
+<section id="dashboard" class="dashboard">
+
+<div class="card">
+<h3>🌳 Sustentabilidade</h3>
+<span>100%</span>
+<p>Compromisso com a preservação ambiental.</p>
+</div>
+
+<div class="card">
+<h3>🚜 Produção</h3>
+<span>+5000</span>
+<p>Alimentos produzidos com responsabilidade.</p>
+</div>
+
+<div class="card">
+<h3>💧 Recursos</h3>
+<span>+10000L</span>
+<p>Uso consciente da água no campo.</p>
+</div>
+
+</section>
+
+<section class="arvore">
+
+<h2>🌳 Plante uma Árvore</h2>
+
+<button class="plantar" onclick="plantar()">
+Plantar
+</button>
+
+<h1 id="contador">0</h1>
+
+</section>
+
+<section class="galeria">
+
+<h2>Agro e Sustentabilidade</h2>
+
+<div class="imagens">
+
+<img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854">
+
+<img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399">
+
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb">
+
+</div>
+
+</section>
+
+<section class="mensagem">
+
+<h2>🌎 Construindo o Amanhã</h2>
+
+<p>
+O futuro sustentável nasce do equilíbrio entre produção, inovação e preservação ambiental.
+O agronegócio moderno demonstra que é possível produzir mais, cuidar da natureza e garantir
+qualidade de vida para as próximas gerações.
+</p>
+
+</section>
+
+<footer>
+
+<h2>🌾 Agro Forte, Futuro Sustentável</h2>
+
+<p>
+Projeto desenvolvido para o Agrinho 2025.
+</p>
+
+</footer>
+
+<script src="script.js"></script>
 
 </body>
 </html>
