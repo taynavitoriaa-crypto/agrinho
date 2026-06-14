@@ -1,0 +1,49 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+}
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1500937386664-56d1dfef3854");
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.overlay{
+    color:white;
+}
+
+.hero h1{
+    font-size:6rem;
+}
+
+.hero h2{
+    font-size:2rem;
+    color:#A5D6A7;
+}
+
+.hero p{
+    margin:20px;
+    font-size:1.2rem;
+}
+
+.botao{
+    background:#2E7D32;
+    color:white;
+    text-decoration:none;
+    padding:15px 30px;
+    border-radius:30px;
+}
